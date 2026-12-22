@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketly — Shop Smart, Live Better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+  <div class="page-shell">
+    <!-- Top Announcement Bar -->
+    <a href="#flash-deal" class="announcement-bar" aria-label="Jump to Flash Deal">
+      <span class="announcement-emoji" aria-hidden="true">🎉</span>
+      <span>Mega Summer Sale is Live! Get Up to <strong>60% OFF</strong></span>
+      <svg class="icon-chevron-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 18 6-6-6-6" />
+      </svg>
+    </a>
+
+    <!-- Main Header -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <div class="header-left">
+          <button type="button" class="icon-btn menu-btn" id="menuToggleBtn" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </button>
+
+          <a href="#top" class="brand-link" aria-label="Marketly home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path d="M12.5 11.5V9.5C12.5 6.46 14.96 4 18 4C21.04 4 23.5 6.46 23.5 9.5V11.5" stroke="#1650D4" stroke-width="2.8" stroke-linecap="round" />
+                <rect x="5" y="10.5" width="26" height="22" rx="5.5" fill="#1650D4" />
+                <path d="M12.5 18.5C14.2 20.5 21.8 20.5 23.5 18.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+                <circle cx="13.5" cy="14.5" r="1.35" fill="#FFFFFF" />
+                <circle cx="22.5" cy="14.5" r="1.35" fill="#FFFFFF" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Marketly</span>
+              <span class="brand-tagline">Shop Smart, Live Better</span>
+            </span>
+          </a>
+        </div>
+
+        <nav class="desktop-nav" aria-label="Primary">
+          <a href="#top" class="active">Home</a>
+          <a href="#categories">Categories</a>
+          <a href="#flash-deal">Deals</a>
+          <a href="#featured">Featured</a>
+          <a href="#best-sellers">Best Sellers</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="accountBtn" aria-label="Account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4.5 20c1.4-4 4.2-6 7.5-6s6.1 2 7.5 6" />
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn badged-btn" id="wishlistBtn" aria-label="Open wishlist">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+            </svg>
+            <span class="badge-count" id="headerWishlistCount">2</span>
+          </button>
+
+          <button type="button" class="icon-btn badged-btn" id="cartBtn" aria-label="Open shopping cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="20" r="1.4" />
+              <circle cx="18" cy="20" r="1.4" />
+              <path d="M2.5 3.5h2.4l2.4 11.2a1.8 1.8 0 0 0 1.76 1.4h9.4a1.8 1.8 0 0 0 1.74-1.35l1.6-6.25H6.1" />
+            </svg>
+            <span class="badge-count" id="headerCartCount">3</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Row -->
+      <div class="container search-row">
+        <form class="search-form" id="searchForm" role="search">
+          <span class="search-leading-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.8-3.8" />
+            </svg>
+          </span>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Search for products, brands and more..."
+            aria-label="Search for products, brands and more"
+          />
+          <button type="submit" class="search-submit-btn" aria-label="Search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.8-3.8" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <!-- Quick Category Strip -->
+      <section class="quick-categories" id="categories" aria-label="Quick categories">
+        <button type="button" class="quick-cat-item" data-category="fashion">
+          <span class="quick-cat-thumb">
+            <img src="assets/cat-fashion.jpg" alt="Fashion" />
+          </span>
+          <span class="quick-cat-label">Fashion</span>
+        </button>
+
+        <button type="button" class="quick-cat-item" data-category="electronics">
+          <span class="quick-cat-thumb">
+            <img src="assets/cat-electronics.jpg" alt="Electronics" />
+          </span>
+          <span class="quick-cat-label">Electronics</span>
+        </button>
+
+        <button type="button" class="quick-cat-item" data-category="beauty">
+          <span class="quick-cat-thumb">
+            <img src="assets/cat-beauty.jpg" alt="Beauty" />
+          </span>
+          <span class="quick-cat-label">Beauty</span>
+        </button>
+
+        <button type="button" class="quick-cat-item" data-category="home">
+          <span class="quick-cat-thumb">
+            <img src="assets/cat-home.jpg" alt="Home" />
+          </span>
+          <span class="quick-cat-label">Home</span>
+        </button>
+
+        <button type="button" class="quick-cat-item" data-category="grocery">
+          <span class="quick-cat-thumb">
+            <img src="assets/cat-grocery.jpg" alt="Grocery" />
+          </span>
+          <span class="quick-cat-label">Grocery</span>
+        </button>
+
+        <button type="button" class="quick-cat-item" data-category="sports">
+          <span class="quick-cat-thumb">
+            <img src="assets/cat-sports.jpg" alt="Sports" />
+          </span>
+          <span class="quick-cat-label">Sports</span>
+        </button>
+
+        <button type="button" class="quick-cat-item" data-category="all">
+          <span class="quick-cat-thumb quick-cat-all" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="6" cy="12" r="1.9" />
+              <circle cx="12" cy="12" r="1.9" />
+              <circle cx="18" cy="12" r="1.9" />
+            </svg>
+          </span>
+          <span class="quick-cat-label">All</span>
+        </button>
+      </section>
+
+      <!-- Active Filter Bar (appears when searching or filtering category) -->
+      <div class="active-filter-bar" id="activeFilterBar" hidden>
+        <span id="activeFilterText">Showing all products</span>
+        <button type="button" class="clear-filter-btn" id="clearFilterBtn">Clear filter</button>
+      </div>
+
+      <!-- Hero Banner -->
+      <section class="hero-card" aria-label="Featured promotion">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">PREMIUM QUALITY. PREMIUM YOU.</p>
+          <h1 class="hero-title">
+            Everything You Need,<br />
+            All in <span class="text-primary">One Place</span>
+          </h1>
+          <p class="hero-subtitle">
+            Discover millions of products from top brands and trusted sellers. Best prices, premium quality &amp; unbeatable service.
+          </p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn btn-primary">
+              Shop Now
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#flash-deal" class="btn btn-outline">Explore Deals</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="assets/hero-products.jpg"
+            alt="Showcase of handbag, headphones, smartphone, smartwatch, camera, and sunglasses"
+            class="hero-image"
+          />
+          <div class="hero-badge" aria-label="Up to 60 percent off">
+            <span class="hero-badge-top">UP TO</span>
+            <span class="hero-badge-num">60%</span>
+            <span class="hero-badge-sub">OFF</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust Strip -->
+      <section class="trust-strip" aria-label="Store guarantees">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 17h4V5H2v12h3" />
+              <path d="M20 17h2v-3.34a4 4 0 0 0-1.17-2.83L19 9h-5" />
+              <circle cx="7.5" cy="17.5" r="2.5" />
+              <circle cx="17.5" cy="17.5" r="2.5" />
+            </svg>
+          </span>
+          <div>
+            <p class="trust-title">Free Shipping</p>
+            <p class="trust-sub">On orders over $49</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+          </span>
+          <div>
+            <p class="trust-title">Easy Returns</p>
+            <p class="trust-sub">30-day return policy</p>
+          </div>
+        </div>
+
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2 4 5v6c0 5.5 3.4 10.6 8 12 4.6-1.4 8-6.5 8-12V5l-8-3Z" />
+              <rect x="9.5" y="10.5" width="5" height="4" rx="1" />
+              <path d="M10.5 10.5V9a1.5 1.5 0 0 1 3 0v1.5" />
+            </svg>
+          </span>
+          <div>
+            <p class="trust-title">Secure Payment</p>
+            <p class="trust-sub">100% protected</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flash Deal Banner -->
+      <section class="flash-deal" id="flash-deal" aria-label="Flash Deal">
+        <div class="flash-left">
+          <div class="flash-product-box">
+            <img src="assets/flash-smartwatch.jpg" alt="Smartwatch Pro Flash Deal" />
+          </div>
+
+          <div class="flash-info">
+            <h2 class="flash-heading">
+              <span class="flash-bolt" aria-hidden="true">⚡</span> Flash Deal
+            </h2>
+            <p class="flash-sub">Limited Time Offer</p>
+            <p class="flash-price-label">Special Price</p>
+            <div class="flash-price-row">
+              <span class="flash-price">$149.99</span>
+              <span class="flash-old-price">$249.99</span>
+            </div>
+            <button type="button" class="btn btn-amber flash-cta" id="flashDealBtn">
+              Shop the Deal
+            </button>
+          </div>
+        </div>
+
+        <div class="flash-timer" aria-label="Deal countdown timer">
+          <div class="timer-box">
+            <span class="timer-val" id="timerDays">02</span>
+            <span class="timer-lbl">DAYS</span>
+          </div>
+          <div class="timer-box">
+            <span class="timer-val" id="timerHours">12</span>
+            <span class="timer-lbl">HRS</span>
+          </div>
+          <div class="timer-box">
+            <span class="timer-val" id="timerMins">45</span>
+            <span class="timer-lbl">MINS</span>
+          </div>
+          <div class="timer-box">
+            <span class="timer-val" id="timerSecs">30</span>
+            <span class="timer-lbl">SECS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular Categories -->
+      <section class="section-block" aria-labelledby="popularCatHeading">
+        <div class="section-header">
+          <h2 class="section-title" id="popularCatHeading">Popular Categories</h2>
+          <a href="#categories" class="section-link">
+            View All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="popular-grid">
+          <button type="button" class="popular-card" data-category="fashion">
+            <img src="assets/cat-fashion.jpg" alt="Fashion category" class="popular-thumb" />
+            <span class="popular-meta">
+              <span class="popular-name">Fashion</span>
+              <span class="popular-count">20,000+ items</span>
+            </span>
+          </button>
+
+          <button type="button" class="popular-card" data-category="electronics">
+            <img src="assets/cat-electronics.jpg" alt="Electronics category" class="popular-thumb" />
+            <span class="popular-meta">
+              <span class="popular-name">Electronics</span>
+              <span class="popular-count">15,000+ items</span>
+            </span>
+          </button>
+
+          <button type="button" class="popular-card" data-category="beauty">
+            <img src="assets/cat-beauty.jpg" alt="Beauty category" class="popular-thumb" />
+            <span class="popular-meta">
+              <span class="popular-name">Beauty</span>
+              <span class="popular-count">8,000+ items</span>
+            </span>
+          </button>
+
+          <button type="button" class="popular-card" data-category="home">
+            <img src="assets/cat-home.jpg" alt="Home Decor category" class="popular-thumb" />
+            <span class="popular-meta">
+              <span class="popular-name">Home Decor</span>
+              <span class="popular-count">12,000+ items</span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="section-block" id="featured" aria-labelledby="featuredHeading">
+        <div class="section-header">
+          <h2 class="section-title" id="featuredHeading">Featured Products</h2>
+          <a href="#best-sellers" class="section-link">
+            View All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="featured-grid" id="featuredGrid">
+          <!-- Featured Card 1 -->
+          <article class="featured-card product-card" data-id="sneakers" data-category="fashion" data-title="Men's Air Sneakers Running Shoes">
+            <span class="discount-badge">-25%</span>
+            <button type="button" class="card-wish-btn" data-wish-id="sneakers" aria-label="Save Men's Air Sneakers Running Shoes to wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+              </svg>
+            </button>
+            <div class="featured-img-wrap">
+              <img src="assets/prod-sneakers.webp" alt="Men's Air Sneakers Running Shoes" />
+            </div>
+            <div class="featured-body">
+              <h3 class="featured-title">Men's Air Sneakers Running Shoes</h3>
+              <div class="rating-row" aria-label="Rated 4.8 out of 5 from 1,234 reviews">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="review-count">(1,234)</span>
+              </div>
+              <div class="price-action-row">
+                <div class="price-group">
+                  <span class="price-now">$59.99</span>
+                  <span class="price-old">$79.99</span>
+                </div>
+                <button type="button" class="add-cart-icon-btn" data-add-id="sneakers" aria-label="Add Men's Air Sneakers Running Shoes to cart">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="20" r="1.4" />
+                    <circle cx="18" cy="20" r="1.4" />
+                    <path d="M2.5 3.5h2.4l2.4 11.2a1.8 1.8 0 0 0 1.76 1.4h9.4a1.8 1.8 0 0 0 1.74-1.35l1.6-6.25H6.1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Card 2 -->
+          <article class="featured-card product-card" data-id="earbuds" data-category="electronics" data-title="Premium Wireless Earbuds Pro">
+            <span class="discount-badge">-20%</span>
+            <button type="button" class="card-wish-btn" data-wish-id="earbuds" aria-label="Save Premium Wireless Earbuds Pro to wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+              </svg>
+            </button>
+            <div class="featured-img-wrap">
+              <img src="assets/prod-earbuds.jpg" alt="Premium Wireless Earbuds Pro" />
+            </div>
+            <div class="featured-body">
+              <h3 class="featured-title">Premium Wireless Earbuds Pro</h3>
+              <div class="rating-row" aria-label="Rated 4.9 out of 5 from 2,631 reviews">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="review-count">(2,631)</span>
+              </div>
+              <div class="price-action-row">
+                <div class="price-group">
+                  <span class="price-now">$69.99</span>
+                  <span class="price-old">$99.99</span>
+                </div>
+                <button type="button" class="add-cart-icon-btn" data-add-id="earbuds" aria-label="Add Premium Wireless Earbuds Pro to cart">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="20" r="1.4" />
+                    <circle cx="18" cy="20" r="1.4" />
+                    <path d="M2.5 3.5h2.4l2.4 11.2a1.8 1.8 0 0 0 1.76 1.4h9.4a1.8 1.8 0 0 0 1.74-1.35l1.6-6.25H6.1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Trusted by Top Brands -->
+      <section class="section-block" aria-labelledby="brandsHeading">
+        <div class="section-header">
+          <h2 class="section-title" id="brandsHeading">Trusted by Top Brands</h2>
+        </div>
+
+        <div class="promo-banners-grid">
+          <div class="promo-banner promo-summer">
+            <img src="assets/banner-summer.jpg" alt="Summer fashion collection" class="promo-bg-img" />
+            <div class="promo-content">
+              <h3 class="promo-title">Summer Collection</h3>
+              <p class="promo-sub">Up to 50% Off</p>
+              <p class="promo-detail">On Fashion &amp; Accessories</p>
+              <button type="button" class="btn btn-dark-brown promo-btn" data-category="fashion">
+                Shop Now
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="promo-banner promo-home">
+            <img src="assets/banner-home.jpg" alt="Modern home essentials sofa" class="promo-bg-img" />
+            <div class="promo-content">
+              <h3 class="promo-title">Home Essentials<br />For Better Living</h3>
+              <p class="promo-sub">Up to 40% Off</p>
+              <p class="promo-detail">On Home &amp; Kitchen</p>
+              <button type="button" class="btn btn-primary promo-btn" data-category="home">
+                Shop Now
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Best Sellers -->
+      <section class="section-block" id="best-sellers" aria-labelledby="bestSellersHeading">
+        <div class="section-header">
+          <h2 class="section-title" id="bestSellersHeading">Best Sellers</h2>
+          <button type="button" class="section-link as-btn" data-category="all">
+            View All
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="bestsellers-grid" id="bestSellersGrid">
+          <!-- Best Seller 1 -->
+          <article class="bestseller-card product-card" data-id="iphone" data-category="electronics" data-title="iPhone 15 Pro Max 256GB">
+            <span class="discount-badge">-22%</span>
+            <button type="button" class="card-wish-btn bs-wish" data-wish-id="iphone" aria-label="Save iPhone 15 Pro Max 256GB to wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+              </svg>
+            </button>
+            <div class="bs-img-wrap">
+              <img src="assets/prod-iphone.webp" alt="iPhone 15 Pro Max 256GB" />
+            </div>
+            <div class="bs-body">
+              <h3 class="bs-title">iPhone 15 Pro Max 256GB</h3>
+              <div class="rating-row compact">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="review-count">(1,200)</span>
+              </div>
+              <div class="bs-price-row">
+                <div class="price-group">
+                  <span class="price-now">$999.99</span>
+                  <span class="price-old">$1,299.99</span>
+                </div>
+                <button type="button" class="bs-add-btn" data-add-id="iphone" aria-label="Add iPhone 15 Pro Max to cart">+</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Best Seller 2 -->
+          <article class="bestseller-card product-card" data-id="macbook" data-category="electronics" data-title="MacBook Air M2 13-inch">
+            <span class="discount-badge">-18%</span>
+            <button type="button" class="card-wish-btn bs-wish" data-wish-id="macbook" aria-label="Save MacBook Air M2 13-inch to wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+              </svg>
+            </button>
+            <div class="bs-img-wrap">
+              <img src="assets/prod-macbook.webp" alt="MacBook Air M2 13-inch" />
+            </div>
+            <div class="bs-body">
+              <h3 class="bs-title">MacBook Air M2 13-inch</h3>
+              <div class="rating-row compact">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="review-count">(1,200)</span>
+              </div>
+              <div class="bs-price-row">
+                <div class="price-group">
+                  <span class="price-now">$1,099.99</span>
+                  <span class="price-old">$1,349.99</span>
+                </div>
+                <button type="button" class="bs-add-btn" data-add-id="macbook" aria-label="Add MacBook Air M2 to cart">+</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Best Seller 3 -->
+          <article class="bestseller-card product-card" data-id="airfryer" data-category="home" data-title="Air Fryer 4.5L Digital Display">
+            <span class="discount-badge">-24%</span>
+            <button type="button" class="card-wish-btn bs-wish" data-wish-id="airfryer" aria-label="Save Air Fryer 4.5L Digital Display to wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+              </svg>
+            </button>
+            <div class="bs-img-wrap">
+              <img src="assets/prod-airfryer.jpg" alt="Air Fryer 4.5L Digital Display" />
+            </div>
+            <div class="bs-body">
+              <h3 class="bs-title">Air Fryer 4.5L Digital Display</h3>
+              <div class="rating-row compact">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="review-count">(662)</span>
+              </div>
+              <div class="bs-price-row">
+                <div class="price-group">
+                  <span class="price-now">$75.99</span>
+                  <span class="price-old">$99.99</span>
+                </div>
+                <button type="button" class="bs-add-btn" data-add-id="airfryer" aria-label="Add Air Fryer to cart">+</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Best Seller 4 -->
+          <article class="bestseller-card product-card" data-id="sofa" data-category="home" data-title="Modern 3-Seater Fabric Sofa">
+            <span class="discount-badge">-20%</span>
+            <button type="button" class="card-wish-btn bs-wish" data-wish-id="sofa" aria-label="Save Modern 3-Seater Fabric Sofa to wishlist">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+              </svg>
+            </button>
+            <div class="bs-img-wrap">
+              <img src="assets/prod-sofa.webp" alt="Modern 3-Seater Fabric Sofa" />
+            </div>
+            <div class="bs-body">
+              <h3 class="bs-title">Modern 3-Seater Fabric Sofa</h3>
+              <div class="rating-row compact">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <span class="review-count">(542)</span>
+              </div>
+              <div class="bs-price-row">
+                <div class="price-group">
+                  <span class="price-now">$299.99</span>
+                  <span class="price-old">$379.99</span>
+                </div>
+                <button type="button" class="bs-add-btn" data-add-id="sofa" aria-label="Add Fabric Sofa to cart">+</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-search-msg" id="emptySearchMsg" hidden>
+          No products matched your filter. Try searching for "sneakers", "earbuds", "iPhone", or "sofa".
+        </p>
+      </section>
+
+      <!-- Customer Testimonial -->
+      <section class="testimonial-section" aria-label="Customer reviews">
+        <div class="testimonial-card" id="testimonialCard">
+          <div class="testimonial-author">
+            <img src="assets/avatar-emily.jpg" alt="Emily Johnson" class="testimonial-avatar" id="testimonialAvatar" />
+            <span class="testimonial-initials" id="testimonialInitials" hidden>DC</span>
+            <div>
+              <p class="testimonial-name" id="testimonialName">Emily Johnson</p>
+              <p class="testimonial-role" id="testimonialRole">Verified Buyer</p>
+            </div>
+          </div>
+          <blockquote class="testimonial-quote" id="testimonialQuote">
+            "Great products, fast delivery, and excellent customer service. Marketly is my go-to shopping destination!"
+          </blockquote>
+        </div>
+
+        <div class="testimonial-dots" role="tablist" aria-label="Testimonial slides">
+          <button type="button" class="dot active" data-slide="0" role="tab" aria-selected="true" aria-label="Review 1"></button>
+          <button type="button" class="dot" data-slide="1" role="tab" aria-selected="false" aria-label="Review 2"></button>
+          <button type="button" class="dot" data-slide="2" role="tab" aria-selected="false" aria-label="Review 3"></button>
+        </div>
+      </section>
+
+      <!-- Newsletter Banner -->
+      <section class="newsletter-card" aria-labelledby="newsletterHeading">
+        <div class="newsletter-left">
+          <span class="newsletter-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </span>
+          <div>
+            <h2 class="newsletter-title" id="newsletterHeading">Get Exclusive Offers &amp; Updates</h2>
+            <p class="newsletter-sub">Join our newsletter and save more on your favorite products.</p>
+          </div>
+        </div>
+
+        <form class="newsletter-form" id="newsletterForm">
+          <input
+            type="email"
+            id="newsletterEmail"
+            class="newsletter-input"
+            placeholder="Enter your email address"
+            aria-label="Email address"
+            required
+          />
+          <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <a href="#top" class="bottom-nav-item active" data-nav="home">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 3.2 3.5 10.1V20a1 1 0 0 0 1 1H9.8v-6.2h4.4V21h5.3a1 1 0 0 0 1-1v-9.9L12 3.2Z" />
+        </svg>
+        <span>Home</span>
+      </a>
+
+      <a href="#categories" class="bottom-nav-item" data-nav="categories">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" />
+          <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" />
+          <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
+          <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" />
+        </svg>
+        <span>Categories</span>
+      </a>
+
+      <a href="#flash-deal" class="bottom-nav-item" data-nav="deals">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z" />
+          <circle cx="7" cy="7" r="1.3" fill="currentColor" />
+        </svg>
+        <span>Deals</span>
+      </a>
+
+      <button type="button" class="bottom-nav-item badged-nav" id="bottomWishlistBtn" data-nav="wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+        </svg>
+        <span class="badge-count small" id="bottomWishlistCount">2</span>
+        <span>Wishlist</span>
+      </button>
+
+      <button type="button" class="bottom-nav-item" id="bottomAccountBtn" data-nav="account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4.5 20c1.4-4 4.2-6 7.5-6s6.1 2 7.5 6" />
+        </svg>
+        <span>Account</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Drawer Backdrop -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+  <!-- Side Navigation Menu Drawer -->
+  <aside class="drawer drawer-left" id="menuDrawer" aria-label="Site navigation" hidden>
+    <div class="drawer-header">
+      <span class="drawer-title">Menu</span>
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Close menu">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <a href="#top" class="menu-drawer-link" data-close-drawer>Home</a>
+      <a href="#categories" class="menu-drawer-link" data-close-drawer>Shop by Category</a>
+      <a href="#flash-deal" class="menu-drawer-link" data-close-drawer>⚡ Flash Deals</a>
+      <a href="#featured" class="menu-drawer-link" data-close-drawer>Featured Products</a>
+      <a href="#best-sellers" class="menu-drawer-link" data-close-drawer>Best Sellers</a>
+      <hr class="drawer-divider" />
+      <button type="button" class="menu-drawer-link as-btn" data-category="fashion" data-close-drawer>Fashion</button>
+      <button type="button" class="menu-drawer-link as-btn" data-category="electronics" data-close-drawer>Electronics</button>
+      <button type="button" class="menu-drawer-link as-btn" data-category="beauty" data-close-drawer>Beauty</button>
+      <button type="button" class="menu-drawer-link as-btn" data-category="home" data-close-drawer>Home &amp; Kitchen</button>
+    </div>
+  </aside>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer drawer-right" id="cartDrawer" aria-label="Shopping cart" hidden>
+    <div class="drawer-header">
+      <span class="drawer-title">Your Cart (<span id="drawerCartTotalQty">3</span>)</span>
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Close cart">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsList"></div>
+    <div class="drawer-footer">
+      <div class="cart-subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <p class="cart-shipping-note">Free shipping unlocked on orders over $49</p>
+      <button type="button" class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Wishlist Drawer -->
+  <aside class="drawer drawer-right" id="wishlistDrawer" aria-label="Wishlist" hidden>
+    <div class="drawer-header">
+      <span class="drawer-title">Wishlist (<span id="drawerWishlistQty">2</span>)</span>
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Close wishlist">&times;</button>
+    </div>
+    <div class="drawer-body" id="wishlistItemsList"></div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
